@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-31T14:01:00.842Z",
-  "date_local": "2026-12-31",
+  "date": "2027-01-01T05:50:43.233Z",
+  "date_local": "2027-01-01",
   "scraped_from": "https://masjidali.ca/salah-timing/",
   "prayers": {
     "fajr": "06:35",
     "dhuhr": null,
     "asr": "15:40",
-    "maghrib": "16:49",
+    "maghrib": "16:50",
     "isha": "18:35"
   },
   "jumuah": {
